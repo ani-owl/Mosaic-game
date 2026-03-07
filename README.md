@@ -5,7 +5,6 @@ Mosaic Game is a C-based project that implements basic game functions for a mosa
 To install the Mosaic game, follow these steps:
 
 bash
-Copy code
 $ git clone https://gitlab.emi.u-bordeaux.fr/pt2/teams/mosaic-a17
 $ cd mosaic-a17
 $ make install
